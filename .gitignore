@@ -1,0 +1,26 @@
+# Python
+venv/
+*.pyc
+__pycache__/
+*.egg-info/
+.env
+
+# Databases
+*.db
+data_cache.db
+mgnrega_data.db
+
+# Node
+node_modules/
+build/
+dist/
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
